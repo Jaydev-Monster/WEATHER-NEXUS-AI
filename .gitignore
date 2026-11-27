@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Streamlit logs
+.streamlit/secrets.toml
+
+# Models and data artifacts
+models/*.joblib
+*.sqlite3
+*.db-journal
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+
+.streamlit/credentials.toml

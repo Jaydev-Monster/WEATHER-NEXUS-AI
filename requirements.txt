@@ -1,0 +1,20 @@
+# Core Dashboard & Web Application Framework
+streamlit>=1.30.0
+
+# Data Manipulation & Numerical Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Interactive Meteorological Visualizations & Geographic Maps
+plotly>=5.18.0
+
+# Machine Learning, Statistical Modeling & Model Persistence
+scikit-learn>=1.3.0
+scipy>=1.11.0
+joblib>=1.3.0
+
+# REST API Telemetry Ingestion
+requests>=2.31.0
+
+# Dataset File Formats (Excel .xlsx / .xls support)
+openpyxl>=3.1.2
